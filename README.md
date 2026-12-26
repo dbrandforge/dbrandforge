@@ -74,6 +74,7 @@ I'm particularly interested in AI products, business intelligence, marketing tec
 I'm open to conversations with developers, marketers, designers, founders and potential partners who want to build meaningful products and solve practical business problems. I value people who bring different strengths, think critically and care about the quality of what we ship.
 
 - **Projects:** [Forgenition](https://github.com/Forgenition) · [GitHub](https://github.com/dbrandforge)
+- **Project website:** [forgenition.com](https://forgenition.com)
 - **Professional network:** [LinkedIn](https://www.linkedin.com/in/abraham-oyetunji)
 - **Contact:** [forgedcreative001@gmail.com](mailto:forgedcreative001@gmail.com)
 
