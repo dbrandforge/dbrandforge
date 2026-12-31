@@ -14,9 +14,9 @@ I have a deep interest in research, intellectual inquiry and understanding how s
 
 ## Selected professional experience
 
-### TARGAR Finance · Chief Marketing Officer (acting)
+### Targar Finance · Chief Marketing Officer (acting)
 
-I previously led marketing at TARGAR Finance, a Nigerian fintech focused on making everyday payments more accessible. My work covered the strategy behind how the product was positioned, communicated and brought closer to its intended audience.
+I previously led marketing at Targar Finance, a Nigerian fintech focused on making everyday payments more accessible. My work covered the strategy behind how the product was positioned, communicated and brought closer to its intended audience.
 
 - **Brand positioning and go-to-market:** shaped the narrative around solving real payment barriers, translating product differentiation into clear, relatable customer value.
 - **Creative strategy:** developed campaign concepts, storytelling frameworks, content pillars, scripts and messaging for consumer awareness and merchant adoption.
@@ -41,21 +41,17 @@ My wider creative and business portfolio includes technical-service marketing an
 
 Forgenition is the product I'm currently building to connect business strategy, marketing, creative execution and operational workflows. At its centre is **FORGE**, an AI business Advisor designed to understand context, reason about opportunities and help users turn insights into purposeful work.
 
-This project brings together the disciplines I have worked across for years: brand building, marketing, research, product development, design and automation. I am preparing it for an open-source release and looking toward collaboration with developers, designers and technology partners.
+This project brings together the disciplines I have worked across for years: brand building, marketing, research, product development, design and automation. I am developing the product and welcome relevant collaboration with developers, designers and technology partners.
 
-### Forge Guard — community automation
+### [Forge Guard](https://github.com/ForgeGuardHQ) — community automation
 
 A separate software project, developed from an open-source WhatsApp bot foundation, for community management and automation, exploring intelligent moderation, scheduled events, administrative workflows and conversational experiences.
 
-### The BrandForge · Creative Advisor
+### Independent marketing and creative strategy
 
-*Forging Brands. Fueling Growth.*
+My work connects research, strategic positioning, creative concepts, art direction, communication and commercially purposeful execution. I approach brand development as an important part of business infrastructure: discovering the context, defining the direction, shaping the execution and learning from results.
 
-I serve as Creative Advisor at **The BrandForge**, a strategy-led marketing agency focused on branding, creative transformation and business growth. Our philosophy is that a brand is an essential part of business infrastructure, not simply a logo or a visual identity.
-
-My work connects research, strategic positioning, creative concepts, art direction, communication and commercially purposeful execution. The agency's approach is built around **The Forge Framework™: Discover → Define → Forge → Grow**, supported by interconnected systems for brand identity, visibility, content, growth and expansion.
-
-This is where my interest in strategic thinking and creativity comes together: developing ideas that are grounded in a real understanding of the business, expressed with clarity and designed to support meaningful growth.
+This is where my interest in strategic thinking and creativity comes together: developing ideas grounded in a real understanding of the business, expressed with clarity and designed to support meaningful growth.
 
 ## How I work
 
@@ -73,9 +69,9 @@ I'm particularly interested in AI products, business intelligence, marketing tec
 
 I'm open to conversations with developers, marketers, designers, founders and potential partners who want to build meaningful products and solve practical business problems. I value people who bring different strengths, think critically and care about the quality of what we ship.
 
-- **Projects:** [Forgenition](https://github.com/Forgenition) · [GitHub](https://github.com/dbrandforge)
+- **Projects:** [Forgenition](https://github.com/Forgenition) · [Forge Guard](https://github.com/ForgeGuardHQ) · [GitHub](https://github.com/dbrandforge)
 - **Project website:** [forgenition.com](https://forgenition.com)
-- **Professional network:** [LinkedIn](https://www.linkedin.com/in/abraham-oyetunji)
+- **Professional network:** [LinkedIn](https://www.linkedin.com/in/forge-dcreative/)
 - **Contact:** [forgedcreative001@gmail.com](mailto:forgedcreative001@gmail.com)
 
 **Forge_dcreative | Nigeria · Building across creativity, commerce and technology.**
