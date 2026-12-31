@@ -25,16 +25,17 @@ I previously led marketing at Targar Finance, a Nigerian fintech focused on maki
 
 That experience reinforced my conviction that effective marketing is a system: understand the market, define the value, build the team and translate strategy into meaningful action.
 
-### Avonleek · Head of Digital and stakeholder committee member
+### HavenLynk · Head of Digital and stakeholder committee member
 
-Held responsibility for digital direction and contributed to stakeholder discussions during my time at Avonleek, which ended in October 2025. My work connected digital communications, marketing strategy and creative planning to wider business objectives.
+Held responsibility for digital direction and contributed to stakeholder discussions during my time at HavenLynk, which ended in October 2025. My work connected digital communications, marketing strategy and creative planning to wider business objectives.
+
+- **Campaign strategy and creative development:** Developed awareness, launch and explainer campaign concepts, merchant acquisition messaging, video and shooting scripts, scene direction, calls to action and production planning.
 
 ### Other selected experience
 
 | Experience | What I worked on |
 | --- | --- |
 | **BRAVOE GADGETS** · Content creation & social media management | Developed creative content, promotional campaigns, social media strategy and advertising. My historical portfolio records document growth from approximately 200 to 2,000+ followers and reach from approximately 300 to 17,000+ over two months. These are recorded portfolio figures, not independently audited metrics. |
-| **HavenLynk** · Campaign strategy & creative development | Developed awareness, launch and explainer campaign concepts, merchant acquisition messaging, video and shooting scripts, scene direction, calls to action and production planning. |
 | **Apple Fix** · Business systems & automation project | Designed an automated business-management spreadsheet for sales, purchases, inventory, debtors, creditors and profit calculations. It was a practical exercise in turning operational needs into a usable system. |
 
 My wider creative and business portfolio includes technical-service marketing and small-business brand development, from positioning and naming to packaging, advertising and campaign execution.
