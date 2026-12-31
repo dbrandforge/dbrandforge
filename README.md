@@ -25,6 +25,10 @@ I previously led marketing at Targar Finance, a Nigerian fintech focused on maki
 
 That experience reinforced my conviction that effective marketing is a system: understand the market, define the value, build the team and translate strategy into meaningful action.
 
+### Avonleek · Head of Digital and stakeholder committee member
+
+Held responsibility for digital direction and contributed to stakeholder discussions during my time at Avonleek, which ended in October 2025. My work connected digital communications, marketing strategy and creative planning to wider business objectives.
+
 ### Other selected experience
 
 | Experience | What I worked on |
